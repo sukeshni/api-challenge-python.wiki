@@ -10,7 +10,7 @@ Welcome to the api-challenge-python wiki!
 - Install through pip in a Virtualenv
 - Development Version Install through git
 
-* I have decided to go with 2nd method as it stable according to our requirement. *
+# I have decided to go with 2nd method as it stable according to our requirement. #
 
 ### STEPS to install django in ubuntu
 In terminal
