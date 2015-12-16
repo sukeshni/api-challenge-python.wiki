@@ -5,12 +5,12 @@ Welcome to the api-challenge-python wiki!
 [reference](https://www.digitalocean.com/community/tutorials/how-to-install-the-django-web-framework-on-ubuntu-14-04)
 
 4 methods to install django 
-1. Global Install from Packages
-2. Global Install through pip
-3. Install through pip in a Virtualenv
-4. Development Version Install through git
+- Global Install from Packages
+- Global Install through pip
+- Install through pip in a Virtualenv
+- Development Version Install through git
 
-I have decided to go with 2nd method as it stable according to our requirement.
+* I have decided to go with 2nd method as it stable according to our requirement. *
 
 ### STEPS to install django in ubuntu
 In terminal
@@ -24,14 +24,14 @@ Note: Here we are using python3 but we can use python version 2 also :)
 ### STEPS to test django challenge using api-first-spec
 
 In terminal
-$ pip install -r app/requirements.txt
-$ codecheck 
+- $ pip install -r app/requirements.txt
+- $ codecheck 
 
 If you get this error 
 'django.core.exceptions.AppRegistryNotReady: Apps aren't loaded yet.'
 run following commands
-$ pip install djangorestframework
-$ pip install django-nose
+- $ pip install djangorestframework
+- $ pip install django-nose
 
 Check
-$ codecheck
+- $ codecheck
