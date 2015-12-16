@@ -2,7 +2,7 @@ Welcome to the api-challenge-python wiki!
 
 ### INSTALLATION - Steps to install django in ubuntu and running api-first-spec
 
-reference: https://www.digitalocean.com/community/tutorials/how-to-install-the-django-web-framework-on-ubuntu-14-04
+[reference](https://www.digitalocean.com/community/tutorials/how-to-install-the-django-web-framework-on-ubuntu-14-04)
 
 4 methods to install django 
 1. Global Install from Packages
