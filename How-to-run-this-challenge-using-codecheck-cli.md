@@ -14,10 +14,10 @@ Welcome to the api-challenge-python wiki!
 
 ### STEPS to install django in ubuntu
 In terminal
-$ sudo apt-get update
-$ sudo apt-get install python3-pip
-$ sudo pip3 install django
-$ django-admin --version -to check if django is installed correctly.
+- $ sudo apt-get update
+- $ sudo apt-get install python3-pip
+- $ sudo pip3 install django
+- $ django-admin --version -to check if django is installed correctly.
 
 Note: Here we are using python3 but we can use python version 2 also :)
 
